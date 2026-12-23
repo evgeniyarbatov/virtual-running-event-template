@@ -1,6 +1,8 @@
 # Virtual Running Event Template
 
-This template builds a static site for a virtual running event and deploys it to S3 with Terraform.
+Run a virtual event along any route: runners log distance, and a map shows how far they have come. This template builds the static site and deploys it to S3 with Terraform.
+
+Example: https://vr-ultra.arbatov.uk
 
 Event fields live in `config.json`. Terraform deployment defaults live in `terraform/variables.tf`.
 
