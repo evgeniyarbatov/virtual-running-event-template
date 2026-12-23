@@ -43,3 +43,6 @@ dev = [
     "mypy>=2.3.0",
     "pandas-stubs>=3.0.3.260530",
 ]
+
+[tool.vulture]
+ignore_names = ["author_name"]
