@@ -23,6 +23,9 @@ test: setup
 render: setup
 	@uv run python scripts/render_event.py
 
+check: setup
+	@uv run python scripts/check_event.py
+
 update: setup
 	@uv run python scripts/update.py
 
@@ -68,6 +71,7 @@ help:
 	@echo "setup    - uv sync"
 	@echo "test     - run unit tests"
 	@echo "render   - render event site data"
+	@echo "check    - find template leftovers and files that disagree"
 	@echo "update   - update event data"
 	@echo "route    - generate route GPX"
 	@echo "stats    - compute route stats"
@@ -78,4 +82,4 @@ help:
 	@echo "deploy   - render, build, and apply terraform"
 	@echo "lock     - uv lock"
 
-.PHONY: setup test render update run build deploy route stats polyline point lock help
+.PHONY: setup test render check update run build deploy route stats polyline point lock help

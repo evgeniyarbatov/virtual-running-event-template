@@ -35,6 +35,11 @@ Event fields live in `config.json`. Terraform deployment defaults live in `terra
 4. `make stats`
 5. Update `config.json` using the outputs:
    add `event_polyline` from `output/polyline.json` and update the `event_*` values based on `output/summary.json`.
+6. In `site/public/metadata.json`, set `total_distance` from `output/summary.json`, and the start and finish times as Unix seconds.
+7. In `terraform/terraform.tf`, set a state `key` unique to this event. Two events with one key replace each other's site.
+8. `make render update check`: `make check` lists template leftovers and files that disagree.
+
+With Claude Code, `/new-event` does these steps with you.
 
 ## Route Tools
 - `make route` generates `output/route.gpx` using `START_POINT` and `FINISH_POINT`.

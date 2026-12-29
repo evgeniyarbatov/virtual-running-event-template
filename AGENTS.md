@@ -15,6 +15,8 @@ Builds a static React site and deploys it to S3 via Terraform.
   setup tools (GPX, polyline, distance stats).
 - `scripts/update.py` — recomputes total distance from `log.json`.
 - `scripts/render_event.py` — renders `config.json` into site data.
+- `scripts/check_event.py` — finds template leftovers and files that disagree (`make check`).
+  In the template itself it always reports leftovers.
 
 ## How to run
 

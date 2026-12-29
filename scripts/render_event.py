@@ -28,6 +28,13 @@ def main() -> None:
 
     print(f"Wrote {output_path}")
 
+    map_path = repo_root / "site" / "public" / "map.json"
+    map_data = json.loads(map_path.read_text(encoding="utf-8"))
+    map_data["polyline"] = config["event_polyline"]
+    map_path.write_text(json.dumps(map_data, indent=2) + "\n", encoding="utf-8")
+
+    print(f"Wrote the route to {map_path}")
+
 
 if __name__ == "__main__":
     main()
