@@ -18,7 +18,8 @@ setup:
 	@uv sync
 
 test: setup
-	@uv run python -m unittest discover -s tests -p 'test_*.py' -v
+	@uv run coverage run -m unittest discover -s tests -p 'test_*.py' -v
+	@uv run coverage report
 
 render: setup
 	@uv run python scripts/render_event.py
